@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Manish 👋
 
-<!--
-**paswanmanish9047-png/paswanmanish9047-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- 🎓 B.Tech Student
+- 💻 Learning Python, Data Analytics, and AI/ML
+- 📊 Built a Student Performance Analysis System
+- 🚀 Interested in AI Engineer and Data Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- Python
+- Pandas
+- NumPy
+- Streamlit
+- Git & GitHub
+- SQL (Learning)
+
+## Projects
+
+### Student Performance Analysis System
+
+Analyzed student datasets, generated reports, visualized trends, and built an interactive dashboard using Streamlit.
+
+Repository:
+https://github.com/paswanmanish9047-png/student-performance-analysis-system
+
+## Currently Learning
+
+- Data Analytics
+- Machine Learning Fundamentals
+- SQL
+- Dashboard Development
